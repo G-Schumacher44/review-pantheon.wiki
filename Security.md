@@ -188,7 +188,3 @@ surfaces this repo directly controls, independent of every layer above:
   second pin on top: the generated stub itself references `G-Schumacher44/review-pantheon` by a
   full commit SHA, not the floating `v1` tag Way C's stub uses — re-pinning either one is an
   explicit, auditable edit, not something that changes under a consumer on its own.
-
-
----
-*Generated from the repo's gated `docs/` by `sync-wiki.py` — do not edit this wiki directly; hand edits are overwritten on the next sync. Changes land via pull request to [the repository](https://github.com/G-Schumacher44/review-pantheon), where the review gate sees them.*

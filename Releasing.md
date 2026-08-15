@@ -103,7 +103,3 @@ with a permissions error, that's the ruleset doing its job, not a bug.
       (`curl -s https://pypi.org/pypi/review-pantheon/json` → the sdist entry's URL + digest —
       wait for the PyPI publish job above to finish first). Without this, `brew install` keeps
       serving the previous release indefinitely.
-
-
----
-*Generated from the repo's gated `docs/` by `sync-wiki.py` — do not edit this wiki directly; hand edits are overwritten on the next sync. Changes land via pull request to [the repository](https://github.com/G-Schumacher44/review-pantheon), where the review gate sees them.*
